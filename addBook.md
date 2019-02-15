@@ -14,12 +14,12 @@
 4. The book is added to the users catalogue
 5. The system presents the user with a success message.
 ## Exceptions
-4.0 If the book is already in the catalogue
-4.1 Present an error message.
-4.2 System returns to step 2
-4.b If the fields are not filled out correctly
-4.1b System presents an error message
-4.2b System returns to step 2
+4.0 If the book is already in the catalogue  
+4.1 Present an error message.  
+4.2 System returns to step 2  
+4.b If the fields are not filled out correctly  
+4.1b System presents an error message  
+4.2b System returns to step 2  
 
 Qualities
 
