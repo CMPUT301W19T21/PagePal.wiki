@@ -1,4 +1,4 @@
-![BasicActions](https://imgur.com/OU5cjik)
+![BasicActions](https://i.imgur.com/OU5cjik)
 
 Storyboard: ![Storyboard](https://raw.githubusercontent.com/CMPUT301W19T21/PagePal/master/doc/Storyboard.png)
 
