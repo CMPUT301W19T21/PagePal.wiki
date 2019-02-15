@@ -17,6 +17,13 @@
 - As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers
 - So that I know the status of all the books I own.
 
+01.05.01:  
+- As an owner, I want to view a list of all my books, filtered by status
+- So that I can quickly see which books are borrowed, etc.
+
+01.06.01:  
+- As an owner, I want to view and edit a book description in my books
+- So that I can change how a book is described.
 
 ## User Profile
 02.01.01:  
