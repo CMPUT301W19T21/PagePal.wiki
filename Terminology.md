@@ -35,6 +35,46 @@
 * In our app, to scan is to read the unique ISBN number that all books have.
 
 [Search](https://www.dictionary.com/browse/search?s=t) To look at, read, or examine (a record, writing, collection, repository, etc.) for information:
-* In our app, it's to lookif a specific book is available and other key information about that book 
+* In our app, it's to look if a specific book is available and other key information about that book 
+
+[Title ](https://www.dictionary.com/browse/title?s=t) The distinguishing name of a book, poem, picture, piece of music, or the like.
+* In our app, it is the name of the book you want to borrow, add, return
+
+[Return](https://www.dictionary.com/browse/return?s=t) To revert to a former owner:
+* In our app, it is to give back the book you have borrowed to the original owner of the book.
+
+[Author](https://www.dictionary.com/browse/author?s=t) The literary production or productions of a writer
+* In our app, it is the original writer of the book. 
+
+[Edit](https://www.dictionary.com/browse/edit?s=t) To revise or correct
+* In our app, it is to change how the book is described. Example: condition 
+
+[Accepted ](https://www.dictionary.com/browse/accepted?s=t) Generally approved; usually regarded as normal, right
+* In our app, it is to agree to borrow the book/take responsibility
+
+[Requested](https://www.dictionary.com/browse/requested?s=t) Something asked for
+* In the app, it is to ask the owner of the book if they are able to borrow the book
+
+[Contact information](http://www.businessdictionary.com/definition/contact.html) An individual's private or personal information by which another person, business, or entity can use to reach the individual.
+* In the app, it is details about the user and other users of the app. 
+
+[Available ](https://www.dictionary.com/browse/available?s=t) Something that is suitable or ready for use
+* In the app, it is one of the statuses of a book. If it's available it is ready to be borrowed or taken. 
+
+[Keyword](https://www.dictionary.com/browse/keywords?s=t) (Digital Technology context) a word used to classify or organize digital content, or to facilitate an online search for information
+* In the app,  It is to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords
+
+[Notified](https://www.dictionary.com/browse/notified?s=t) To inform (someone) or give notice to
+* In the app, it's when the owner gets a message stating that somebody wants to borrow their book
+
+[Decline](https://www.dictionary.com/browse/decline?s=t) To withhold or deny consent to do, enter into or upon, etc.; refuse:
+* In the app, the owner can say no to a request to borrow their book
+
+[Automatically](https://www.dictionary.com/browse/automatically?s=t) In a manner independent of a decision or action:
+* In the app, it is the tracking of the book that is automatic
+
+
+
+
 
 
