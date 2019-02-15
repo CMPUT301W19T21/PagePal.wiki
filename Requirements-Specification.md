@@ -126,7 +126,9 @@
 - So that I can easily meet up with the borrower.
 
  09.02.01:  
--  As a borrower, I want to view the geo location of where to receive a book I will be borrowing
+- As a borrower, I want to view the geo location of where to receive a book I will be borrowing
 - So that I can easily pick up the book from the owner.
 
 ## Wow!
+- As a borrower, I want to see recommended books based on my reading history
+- So that I can find books that are listed that I might like to read.
