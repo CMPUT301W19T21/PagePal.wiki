@@ -43,17 +43,90 @@
 - So that I can quickly see the owner or borrower of a book.
 
 ## Searching
+03.01.01:  
+- As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords
+- So I can find books I want to read.
+
+03.02.01:  
+- As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status
+- So that searches provide meaningful information.
 
 ## Requesting
+04.01.01:  
+- As a borrower, I want to request a book that is not currently accepted or borrowed
+- So that the owner knows I want to borrow a book.
+
+04.02.01:  
+- As a borrower, I want to view a list of books I have requested, each book with its description, and owner username
+- So I can see which books I have already asked for.
+
+04.03.01:  
+- As an owner, I want to be notified of a request
+- So that I can quickly respond to any requests on my books
+
+04.04.01:  
+- As an owner, I want to view all the requests on one of my books
+- So that I can respond to any open request.
 
 ## Accepting
+05.01.01:  
+- As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
+- So that the requester knows they may borrow the book.
+
+05.02.01:  
+- As an owner, I want to decline a request on one of my books
+- So that the requester knows they may not borrow the book.
+
+05.03.01:  
+- As a borrower, I want to be notified of an accepted request
+- So that I know I may borrow a book.
+
+05.04.01:  
+- As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username
+- So that I know how to get in touch with the owner to pick them up.
 
 ## Borrowing
+ 06.01.01:  
+- As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed
+- So that my books are automatically tracked.
+
+06.02.01:  
+- As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it
+- So that the books I borrow are automatically tracked.
+
+06.03.01:  
+- As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username
+- So can keep track of the books I have borrowed.
 
 ## Returning
+07.01.01:  
+- As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available
+- So that books I return are automatically returned.
+
+07.02.01:  
+- As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+- So that books of mine that are returned show up as available again.
 
 ## Photographs
+08.01.01:  
+- As an owner, I want to optionally attach a photograph to a book of mine
+- So that people can see the cover/version/condition of the book
+
+ 08.02.01:  
+- As an owner, I want to delete any attached photograph for a book of mine
+- So that I can keep the photos up to date.
+
+08.03.01:  
+- As an owner or borrower, I want to view any attached photograph for a book
+- So that I can see the cover/version/condition of the book.
 
 ## Location
+09.01.01:  
+- As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
+- So that I can easily meet up with the borrower.
+
+ 09.02.01:  
+-  As a borrower, I want to view the geo location of where to receive a book I will be borrowing
+- So that I can easily pick up the book from the owner.
 
 ## Wow!
