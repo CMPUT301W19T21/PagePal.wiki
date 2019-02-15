@@ -1,24 +1,22 @@
 # Requirements Specification
 
 ## Books
-01.01.01:
-
+01.01.01:  
 - As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)
 - So that I can keep track of the books that I own.
 
-01.02.01:
-
+01.02.01:  
 - As an owner, I want the book description by scanning it off the book (at least the ISBN)
 - So that I can quickly find out what a book is about.
 
-01.03.01:
-
+01.03.01:  
 - As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed
 - So that I can see the availability of any books I own or am interested in.
 
 01.04.01:  
 - As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers
 - So that I know the status of all the books I own.
+
 
 ## User Profile
 02.01.01:  
