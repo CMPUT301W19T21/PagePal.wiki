@@ -8,12 +8,14 @@ Overview:
 
 ## Project Part 4 03/11/2019
 
-- [ ] User_Account
+- [ ] User_Account March 1st
   - [ ] US 02.01.01
   - [ ] US 02.02.01
   - [ ] US 02.03.01
 
-- [ ] AddBook
+- [ ] Firebase Connectivity March 1st
+
+- [ ] AddBook March 8th
   - [ ] US 01.01.01
 
 - [ ] Edit/Delete Book
@@ -56,7 +58,7 @@ Overview:
   - [ ] US 08.02.01
   - [ ] US 08.03.01
 
-- [ ] Location
+- [ ] Location March 8th
   - [ ] US 09.01.01
   - [ ] US 09.02.01
 
