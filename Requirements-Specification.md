@@ -21,7 +21,9 @@
 - So that I know the status of all the books I own.
 
 ## User Profile
-
+02.01.01:  
+- As an owner or borrower, I want a profile with a unique username and my contact information 
+- So that people can contact me about books I own or have borrowed.
 ## Searching
 
 ## Requesting
