@@ -6,6 +6,17 @@
 - As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)
 - So that I can keep track of the books that I own.
 
+01.02.01:
+
+- As an owner, I want the book description by scanning it off the book (at least the ISBN)
+- So that I can quickly find out what a book is about.
+
+01.03.01:
+
+- As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed
+- So that I can see the availability of any books I own or am interested in.
+
+
 ## User Profile
 
 ## Searching
