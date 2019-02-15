@@ -1,4 +1,5 @@
-
+# User Interface Diagrams
+## Main Flow
 Basic Actions:
 ![BasicActions](https://i.imgur.com/OU5cjik.png)
 Borrower Actions Only:
@@ -6,7 +7,7 @@ Borrower Actions Only:
 Owner Actions Only:
 ![OwnerActions](https://i.imgur.com/yR8OhNk.png)
 
-
+## Storyboard
 Storyboard: ![Storyboard](https://raw.githubusercontent.com/CMPUT301W19T21/PagePal/master/doc/Storyboard.png)
 
 Flow:
