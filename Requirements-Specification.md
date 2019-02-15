@@ -9,7 +9,7 @@
 - As an owner, I want the book description by scanning it off the book (at least the ISBN)
 - So that I can quickly find out what a book is about.
 
-[01.03.01]():  
+[01.03.01](https://github.com/CMPUT301W19T21/PagePal/wiki/check_status):  
 - As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed
 - So that I can see the availability of any books I own or am interested in.
 
