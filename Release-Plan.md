@@ -11,7 +11,7 @@ Overview:
 - [ ] User_Account February 22nd
   - [ ] US 02.01.01
   - [ ] US 02.02.01
-  - [X] US 02.03.01
+  - [ ] US 02.03.01
 
 - [ ] AddBook February 22nd
   - [ ] US 01.01.01
