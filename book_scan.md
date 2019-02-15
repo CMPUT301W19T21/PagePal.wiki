@@ -11,8 +11,8 @@
 3. The system matches the ISBN to the description.
 4. System presents the description.
 
-# Exceptions
-3. The ISBN is not related to a book in the catalogue  
+## Exceptions
+3.0 The ISBN is not related to a book in the catalogue  
 3.1 System presents an error  
 3.2 System returns to step 1  
 
