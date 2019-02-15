@@ -130,5 +130,6 @@
 - So that I can easily pick up the book from the owner.
 
 ## Wow!
+[10.01.01:](https://github.com/CMPUT301W19T21/PagePal/wiki/recommendations)
 - As a borrower, I want to see recommended books based on my reading history
 - So that I can find books that are listed that I might like to read.
