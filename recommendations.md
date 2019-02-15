@@ -2,7 +2,7 @@
 |-|-|
 |Participating Actors|User|
 |Goal|See a list of recommended books for the User that are relevant to their interests|
-|Trigger|Click on the recommendations option in the user profile|
+|Trigger|Click on the recommendations option in the menu|
 |Precondition|The user has borrowed a book before|
 |Postcondition|Up to 5 books are listed as recommendations|
 ## Basic Flow
