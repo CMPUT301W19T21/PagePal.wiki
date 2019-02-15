@@ -13,6 +13,6 @@
 - [Location](https://github.com/CMPUT301W19T21/PagePal/wiki/Requirements-Specification#location)
 - [Wow](https://github.com/CMPUT301W19T21/PagePal/wiki/Requirements-Specification#wow)
 
-- [Release Planning] (https://github.com/CMPUT301W19T21/PagePal/wiki/Release-Plan)
+- [Release Planning](https://github.com/CMPUT301W19T21/PagePal/wiki/Release-Plan)
 
 [Glossary](https://github.com/CMPUT301W19T21/PagePal/wiki/Glossary)
