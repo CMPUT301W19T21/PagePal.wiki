@@ -1,11 +1,10 @@
-![BasicActions](https://i.imgur.com/OU5cjik.png)
 
 Basic Actions:
 ![BasicActions](https://i.imgur.com/OU5cjik.png)
 Borrower Actions Only:
-
+![BorrowerActions](https://i.imgur.com/sT4VToh.png)
 Owner Actions Only:
-
+![OwnerActions](https://i.imgur.com/yR8OhNk.png)
 
 
 Storyboard: ![Storyboard](https://raw.githubusercontent.com/CMPUT301W19T21/PagePal/master/doc/Storyboard.png)
