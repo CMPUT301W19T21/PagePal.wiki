@@ -2,6 +2,9 @@
 
 Overview:
 * Our strategy for implementation of our app is to achieve core functionality early, and then proceed with riskier implementations as early as possible.
+* We want to implement connectivity early as well because this is crucial for our searching, and lending behaviours.
+* Testing will occur side by side with development.
+* We would like to have our app completed a week before the final project 5 deadline to allow for time to do final bug checking, and presentation preparation.
 
 - [ ] Incomplete
 - [X] Compete
