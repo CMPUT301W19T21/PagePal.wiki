@@ -6,3 +6,35 @@
 |Trigger|User hits add button|
 |Precondition|User knows the details of the book to add|
 |Postcondition|On success the book is added to the users catalogue|
+|Basic Flow|User hits the add button
+User goes to a page with empty fields to enter the information about the book they want to add.
+User hits the complete button
+The book is added to the users catalogue
+The system presents the user with a success message.|
+|Exceptions|
+4. If the book is already in the catalogue
+4.1 Present an error message.
+4.2 System returns to step 2
+4.b If the fields are not filled out correctly
+4.1b System presents an error message
+4.2b System returns to step 2|
+Qualities
+
+
+Constraints
+ISBN used for book id
+Includes
+
+
+Extends
+
+
+Related Artifacts
+
+
+Notes
+
+
+Open Issues
+
+
