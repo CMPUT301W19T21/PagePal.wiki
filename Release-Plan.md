@@ -35,23 +35,24 @@ Overview:
   - [ ] US 03.01.01
   - [ ] US 03.02.01
 
-- [ ] Location March 8th
-  - [ ] US 09.01.01
-  - [ ] US 09.02.01
-
 - [ ] Requesting March 8th
   - [ ] US 04.01.01
   - [ ] US 04.02.01
   - [ ] US 04.03.01
   - [ ] US 04.04.01
 
-## Project Part 5 04/01/2019
-
-- [ ] Accepting March 15th
+- [ ] Accepting March 8th
   - [ ] US 05.01.01
   - [ ] US 05.02.01
   - [ ] US 05.03.01
   - [ ] US 05.04.01
+
+
+## Project Part 5 04/01/2019
+
+- [ ] Location March 15th
+  - [ ] US 09.01.01
+  - [ ] US 09.02.01
 
 - [ ] Photographs March 15th
   - [ ] US 08.01.01
