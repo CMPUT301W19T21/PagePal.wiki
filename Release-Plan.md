@@ -3,10 +3,10 @@
 Overview:
 * Our strategy for implementation of our app is to achieve core functionality early, and then proceed with riskier implementations as early as possible.
 
-- []User_Account
-  - [] US 02.01.01
-  - [] US 02.02.01
-  - [] US 02.03.01
+- [ ]User_Account
+  - [ ] US 02.01.01
+  - [ ] US 02.02.01
+  - [ ] US 02.03.01
 
 [] AddBook
 [] US 01.01.01
