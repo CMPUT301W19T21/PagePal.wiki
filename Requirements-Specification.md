@@ -40,7 +40,7 @@
 
 02.03.01:  
 - As an owner or borrower, I want to retrieve and show the profile of a presented username
-- So that I can quickly see the owner or borrower of a book.
+- So that I can quickly find contact information for any user.
 
 ## Searching
 03.01.01:  
@@ -49,12 +49,12 @@
 
 03.02.01:  
 - As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status
-- So that searches provide meaningful information.
+- So that searches provide meaningful information and that I am only viewing books that are available.
 
 ## Requesting
 04.01.01:  
 - As a borrower, I want to request a book that is not currently accepted or borrowed
-- So that the owner knows I want to borrow a book.
+- So that the owner knows I want to borrow a book, and so that I am not requesting books that are not available.
 
 04.02.01:  
 - As a borrower, I want to view a list of books I have requested, each book with its description, and owner username
@@ -105,12 +105,12 @@
 
 07.02.01:  
 - As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
-- So that books of mine that are returned show up as available again.
+- So that returned books show up as available again.
 
 ## Photographs
 08.01.01:  
 - As an owner, I want to optionally attach a photograph to a book of mine
-- So that people can see the cover/version/condition of the book
+- So that people can see the cover, version, and condition of the book
 
  08.02.01:  
 - As an owner, I want to delete any attached photograph for a book of mine
@@ -118,16 +118,16 @@
 
 08.03.01:  
 - As an owner or borrower, I want to view any attached photograph for a book
-- So that I can see the cover/version/condition of the book.
+- So that I can see the cover, version, and condition of the book.
 
 ## Location
 09.01.01:  
 - As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
-- So that I can easily meet up with the borrower.
+- So that I can choose the location of the drop-off. 
 
  09.02.01:  
 - As a borrower, I want to view the geo location of where to receive a book I will be borrowing
-- So that I can easily pick up the book from the owner.
+- So that I know where to pick up the book from the owner.
 
 ## Wow!
 [10.01.01:](https://github.com/CMPUT301W19T21/PagePal/wiki/recommendations)
