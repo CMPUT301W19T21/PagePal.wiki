@@ -1,5 +1,13 @@
 ![BasicActions](https://i.imgur.com/OU5cjik.png)
 
+Basic Actions:
+![BasicActions](https://i.imgur.com/OU5cjik.png)
+Borrower Actions Only:
+
+Owner Actions Only:
+
+
+
 Storyboard: ![Storyboard](https://raw.githubusercontent.com/CMPUT301W19T21/PagePal/master/doc/Storyboard.png)
 
 Flow:
