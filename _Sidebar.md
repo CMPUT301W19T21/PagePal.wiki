@@ -13,3 +13,4 @@
 - [Location](https://github.com/CMPUT301W19T21/PagePal/wiki/Requirements-Specification#location)
 - [Wow](https://github.com/CMPUT301W19T21/PagePal/wiki/Requirements-Specification#wow)
 
+[Glossary](https://github.com/CMPUT301W19T21/PagePal/wiki/Glossary)
