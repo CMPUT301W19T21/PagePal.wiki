@@ -1,4 +1,5 @@
 |Use Case Name|check_Status|
+|-|-|
 |Participating Actors|System, Owner, Borrower|
 |Goal|Display the status of a book|
 |Trigger|User brings up a book in a catalogue|
