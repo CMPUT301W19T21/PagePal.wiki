@@ -42,6 +42,8 @@ Overview:
   - [ ] US 04.03.01
   - [ ] US 04.04.01
 
+## Project Part 5 04/01/2019
+
 - [ ] Accepting March 15th
   - [ ] US 05.01.01
   - [ ] US 05.02.01
@@ -52,8 +54,6 @@ Overview:
   - [ ] US 08.01.01
   - [ ] US 08.02.01
   - [ ] US 08.03.01
-
-## Project Part 5 04/01/2019
 
 - [ ] Wow March 22nd
   - [ ] US 10.01.01
