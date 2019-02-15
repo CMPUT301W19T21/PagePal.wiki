@@ -6,7 +6,7 @@
 |Trigger|User hits add button|
 |Precondition|User knows the details of the book to add|
 |Postcondition|On success the book is added to the users catalogue|
-|Basic Flow|
+|Basic Flow|\
 - User hits the add button 
 - User goes to a page with empty fields to enter the information about the book they want to add.
 - User hits the complete button
