@@ -3,6 +3,9 @@
 Overview:
 * Our strategy for implementation of our app is to achieve core functionality early, and then proceed with riskier implementations as early as possible.
 
+[ ] Incomplete
+[X] Compete
+
 - [ ] User_Account
   - [ ] US 02.01.01
   - [ ] US 02.02.01
