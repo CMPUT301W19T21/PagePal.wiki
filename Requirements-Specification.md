@@ -25,10 +25,23 @@
 - As an owner, I want to view and edit a book description in my books
 - So that I can change how a book is described.
 
+01.07.01:  
+- As an owner, I want to delete a book in my books
+- So I can stop them from being borrowed or get rid of them.
+
 ## User Profile
 02.01.01:  
 - As an owner or borrower, I want a profile with a unique username and my contact information 
 - So that people can contact me about books I own or have borrowed.
+
+02.02.01:  
+- As an owner or borrower, I want to edit the contact information in my profile
+- So that people can see my current info.
+
+02.03.01:  
+- As an owner or borrower, I want to retrieve and show the profile of a presented username
+- So that I can quickly see the owner or borrower of a book.
+
 ## Searching
 
 ## Requesting
