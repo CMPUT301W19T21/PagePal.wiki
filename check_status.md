@@ -11,9 +11,9 @@
 4. Present the status of said book
 
 ## Exceptions
-2.0 If the book does not exist
-2.1 Present Error
-2.2 Return to 1
+2.0 If the book does not exist  
+2.1 Present Error  
+2.2 Return to 1  
 
 
 Qualities
