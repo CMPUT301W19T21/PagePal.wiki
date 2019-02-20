@@ -2,6 +2,7 @@
 ## Main Flow
 Basic Actions:
 ![BasicActions](https://i.imgur.com/OU5cjik.png)
+[full size image](https://camo.githubusercontent.com/1e1e1a5cdfa28a31995cd447f4d6511cfda97454/68747470733a2f2f692e696d6775722e636f6d2f4f5535636a696b2e706e67)
 Borrower Actions Only:
 ![BorrowerActions](https://i.imgur.com/sT4VToh.png)
 Owner Actions Only:
