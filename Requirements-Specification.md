@@ -7,7 +7,7 @@
 
 [01.02.01](https://github.com/CMPUT301W19T21/PagePal/wiki/book_scan):  
 - As an owner, I want the book description by scanning it off the book (at least the ISBN)
-- So that I can quickly find out what a book is about.
+- So that I can quickly view the details and status of the book in the app.
 
 [01.03.01](https://github.com/CMPUT301W19T21/PagePal/wiki/check_status):  
 - As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed
