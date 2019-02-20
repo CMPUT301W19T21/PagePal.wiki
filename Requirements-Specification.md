@@ -71,7 +71,7 @@
 ## Accepting
 05.01.01:  
 - As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
-- So that the requester knows they may borrow the book.
+- So that I can begin lending the book to the requester, and the status of the book is updated so that other requesters know the book has been lent out.
 
 05.02.01:  
 - As an owner, I want to decline a request on one of my books
@@ -105,7 +105,7 @@
 
 07.02.01:  
 - As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
-- So that returned books show up as available again.
+- So that I can easily accept books books being returned and returned books show up as available again.
 
 ## Photographs
 08.01.01:  
@@ -131,5 +131,5 @@
 
 ## Wow!
 [10.01.01:](https://github.com/CMPUT301W19T21/PagePal/wiki/recommendations)
-- As a borrower, I want to see recommended books based on my reading history
+- As a borrower, I want to see recommended books based on my reading history 
 - So that I can find books that are listed that I might like to read.
