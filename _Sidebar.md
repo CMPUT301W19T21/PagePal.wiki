@@ -15,6 +15,9 @@
 
 [User Interface](https://github.com/CMPUT301W19T21/PagePal/wiki/User-Interface)
 
+- [Mock Ups](wiki/User-Interface#Mock-Ups)
+- [Storyboard](wiki/User-Interface#Storyboard)
+
 [Release Planning](https://github.com/CMPUT301W19T21/PagePal/wiki/Release-Plan)
 
 [Glossary](https://github.com/CMPUT301W19T21/PagePal/wiki/Glossary)
