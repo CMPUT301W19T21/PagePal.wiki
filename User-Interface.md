@@ -1,4 +1,20 @@
 # User Interface Diagrams
+## Mock Ups
+![Login](https://https://i.imgur.com/vMellN1.png)
+![Signup](https://i.imgur.com/abzuFUq.png)
+![HomePage](https://i.imgur.com/Jpe7IB0.png)
+![Search](https://i.imgur.com/93JHcHa.png)
+![Profile](https://i.imgur.com/PImguBU.png)
+![EditProfile](https://i.imgur.com/vpQPwRa.png)
+![Notifications](https://i.imgur.com/fWCA16t.png)
+![AllMyBooks](https://i.imgur.com/E6E4enY.png)
+![AddBook](https://i.imgur.com/ZX3ddCt.png)
+![Edit Book](https://i.imgur.com/apfinQ4.png)
+![BorrowedRequested](https://i.imgur.com/VRpaGJ1.png)
+![BookProfile](https://i.imgur.com/y9KOV7f.png)
+![Map](https://i.imgur.com/Q415BBO.png)
+![ISBN](https://i.imgur.com/KS4fOad.png)
+![Recommendations](https://i.imgur.com/bRmV1jk.png)
 ## Main Flow
 Basic Actions:
 ![BasicActions](https://i.imgur.com/OU5cjik.png)
