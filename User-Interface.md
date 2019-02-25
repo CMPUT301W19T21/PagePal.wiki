@@ -1,6 +1,6 @@
 # User Interface Diagrams
 ## Mock Ups
-![Login](https://https://i.imgur.com/vMellN1.png)
+![Login](https://i.imgur.com/vMellN1.png)
 ![Signup](https://i.imgur.com/abzuFUq.png)
 ![HomePage](https://i.imgur.com/Jpe7IB0.png)
 ![Search](https://i.imgur.com/93JHcHa.png)
