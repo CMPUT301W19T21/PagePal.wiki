@@ -1,6 +1,4 @@
-# Project home
-
-[Requirements](wiki/Requirements-Specification#requirements-specification)
+[Requirements](wiki/Requirements-Specification)
 
 [User Interface](wiki/User-Interface)
 
