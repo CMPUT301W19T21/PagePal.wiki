@@ -75,7 +75,7 @@ Owner Actions Only:
 
 ## Storyboard
 Storyboard: ![Storyboard](https://i.imgur.com/dAcfO7b.png)
-[full size image](https://camo.githubusercontent.com/f55412beaf279dbac35b10534f776b03e69c29e4/68747470733a2f2f692e696d6775722e636f6d2f73543456546f682e706e67)
+
 Flow:
 1. Login page. This is the first page the user sees when they open the app 
 2. New account page. This is what the user sees when they haven’t used the app before and need to make a new account (US 02.01.01)
