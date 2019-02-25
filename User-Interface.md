@@ -61,7 +61,8 @@
 ------
 
 
-## Storyboard [full size image](https://i.imgur.com/6TLqH8J.png)
+## Storyboard 
+[(full size image)](https://i.imgur.com/6TLqH8J.png)
 Storyboard: ![Storyboard](https://i.imgur.com/6TLqH8J.png)
 
 ### Flow:
