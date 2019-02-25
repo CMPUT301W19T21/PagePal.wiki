@@ -62,7 +62,7 @@
 
 
 ## Storyboard
-Storyboard: ![Storyboard](https://imgur.com/a/vdZyyU2)
+Storyboard: ![Storyboard](https://i.imgur.com/6TLqH8J.png)
 
 ### Flow:
 1. Login page. This is the first page the user sees when they open the app 
