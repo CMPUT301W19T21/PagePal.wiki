@@ -18,3 +18,5 @@
 [Release Planning](https://github.com/CMPUT301W19T21/PagePal/wiki/Release-Plan)
 
 [Glossary](https://github.com/CMPUT301W19T21/PagePal/wiki/Glossary)
+
+[UML](https://github.com/CMPUT301W19T21/PagePal/wiki/UML)
