@@ -60,23 +60,11 @@
 
 ------
 
-## Main Flow
-Basic Actions:
-![BasicActions](https://i.imgur.com/OU5cjik.png)
-[full size image](https://camo.githubusercontent.com/1e1e1a5cdfa28a31995cd447f4d6511cfda97454/68747470733a2f2f692e696d6775722e636f6d2f4f5535636a696b2e706e67)
-
-Borrower Actions Only:
-![BorrowerActions](https://i.imgur.com/sT4VToh.png)
-[full size image](https://camo.githubusercontent.com/f55412beaf279dbac35b10534f776b03e69c29e4/68747470733a2f2f692e696d6775722e636f6d2f73543456546f682e706e67)
-
-Owner Actions Only:
-![OwnerActions](https://i.imgur.com/yR8OhNk.png)
-[full size image](https://camo.githubusercontent.com/f55412beaf279dbac35b10534f776b03e69c29e4/68747470733a2f2f692e696d6775722e636f6d2f73543456546f682e706e67)
 
 ## Storyboard
 Storyboard: ![Storyboard](https://i.imgur.com/dAcfO7b.png)
 
-Flow:
+### Flow:
 1. Login page. This is the first page the user sees when they open the app 
 2. New account page. This is what the user sees when they haven’t used the app before and need to make a new account (US 02.01.01)
 3. Main page. This is what the user sees after they login to the app or, in this case, create a new account. At the bottom is a menu with a bunch of actions that they can perform.  
