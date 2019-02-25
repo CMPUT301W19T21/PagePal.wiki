@@ -76,23 +76,21 @@ Owner Actions Only:
 ## Storyboard
 Storyboard: ![Storyboard](https://i.imgur.com/dAcfO7b.png)
 [full size image](https://camo.githubusercontent.com/f55412beaf279dbac35b10534f776b03e69c29e4/68747470733a2f2f692e696d6775722e636f6d2f73543456546f682e706e67)
-
 Flow:
 1. Login page. This is the first page the user sees when they open the app 
 2. New account page. This is what the user sees when they haven’t used the app before and need to make a new account (US 02.01.01)
-3. Main page. This is what the user sees after they login to the app or, in this case, create a new account.
-4. The user has clicked the menu button and is presented with various actions they can perform
-5. The user clicked the “Add A Book” button, and is presented with text fields to enter the book information (US 01.01.01)
-6. The user has added the book and now shows up on their “All my Books” page as available, with all the relevant information, as well as a delete and edit button. (US 01.04.01, US 01.07.01)
-7. A borrower has requested the book, so the status now shows “Requested” (US 01.03.01)
-8. The owner has clicked on the book and is shown the details of the request, including the book info and the user who requested it. They are shown the option to accept or decline (US 04.03.01, US 04.04.01, US 05.02.01)
-9. The owner is prompted to select a drop-off location (US 09.01.01)
-10. The status of the book is updated to “Accepted” (US 01.03.01)
-11. The owner is shown information about the request, and is given the option to initiate the request (US 04.03.01)
-12. The owner is prompted to scan the book to give it to the borrower (US 06.01.01)
-13. The owner now sees their book with the status “Borrowed. (US 01.03.01, US 01.04.01)
-14. The owner was also shown a notification that their book was requested (US 04.03.01)
-15. The borrower is done with the book and wants to return the book
-16. The owner is shown the location that the borrower wants to return the book, and is prompted with a button to initiate the return process
-17. The owner is then prompted with the option to scan the barcode to complete the return (US 07.02.01)
-18. The status of the book is updated to say “Available” again since the book has been returned (US 01.03.01, US 01.04.01)
+3. Main page. This is what the user sees after they login to the app or, in this case, create a new account. At the bottom is a menu with a bunch of actions that they can perform.  
+4. The user has clicked the "My Books" icon and will now see all of the books they currently own (1.04.01).
+5. The user clicked the plus button to "Add a Book", and is presented with text fields to enter the book information (US 01.01.01)
+6. The user has added the book and now shows up on their “All My Books” page as AVAILABLE, with all the relevant information, as well as a delete and edit button. (US 01.04.01, US 01.07.01)
+7. The user can go to their messages from an icon on the bottom menu. They will recieve a message when a borrower requests the book. (US 04.03.01) 
+8. A borrower has requested the book, so the status now shows REQUESTED (US 01.03.01)
+9. The owner has clicked on the book and is shown the details of the request, including the book info and the user who requested it. They are given the option to accept or decline (US 04.04.01, US 05.01.01, US 05.02.01)
+10. The owner is prompted to select a drop-off location (US 09.01.01)
+11. The status of the book is updated to ACCEPTED (US 01.03.01)
+12. The book profile is now updated to display information about the transaction in progress. 
+13. The owner is prompted to scan the book to give it to the borrower (US 06.01.01)
+14. The owner now sees their book with the status BORROWED. (US 01.03.01, US 01.04.01)
+15. When the borrower is done with the book, the owner can go to Book Profile to start the transaction
+16. The owner is then prompted with the option to scan the barcode to complete the return (US 07.02.01)
+17. The status of the book is updated to say AVAILABLE again since the book has been returned (US 01.03.01, US 01.04.01)
