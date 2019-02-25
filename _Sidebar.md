@@ -1,6 +1,6 @@
-[Home](wiki)
+[Home]()
 
-[Requirements](wiki/Requirements-Specification#requirements-specification)
+[Requirements](Requirements-Specification#requirements-specification)
 
 - [Books](wiki/Requirements-Specification#books)
 - [User Profile](wiki/Requirements-Specification#user-profile)
