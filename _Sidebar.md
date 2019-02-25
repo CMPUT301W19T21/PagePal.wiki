@@ -2,24 +2,24 @@
 
 [Requirements](Requirements-Specification#requirements-specification)
 
-- [Books](wiki/Requirements-Specification#books)
-- [User Profile](wiki/Requirements-Specification#user-profile)
-- [Searching](wiki/Requirements-Specification#searching)
-- [Requesting](wiki/Requirements-Specification#requesting)
-- [Accepting](wiki/Requirements-Specification#accepting)
-- [Borrowing](wiki/Requirements-Specification#borrowing)
-- [Returning](wiki/Requirements-Specification#returning)
+- [Books](Requirements-Specification#books)
+- [User Profile](Requirements-Specification#user-profile)
+- [Searching](Requirements-Specification#searching)
+- [Requesting](Requirements-Specification#requesting)
+- [Accepting](Requirements-Specification#accepting)
+- [Borrowing](Requirements-Specification#borrowing)
+- [Returning](Requirements-Specification#returning)
 - [Photographs](Requirements-Specification#photographs)
-- [Location](wiki/Requirements-Specification#location)
-- [Wow](wiki/Requirements-Specification#wow)
+- [Location](Requirements-Specification#location)
+- [Wow](Requirements-Specification#wow)
 
-[User Interface](wiki/User-Interface)
+[User Interface](User-Interface)
 
-- [Mock Ups](wiki/User-Interface#Mock-Ups)
-- [Storyboard](wiki/User-Interface#Storyboard)
+- [Mock Ups](User-Interface#Mock-Ups)
+- [Storyboard](User-Interface#Storyboard)
 
-[Release Planning](wiki/Release-Plan)
+[Release Planning](Release-Plan)
 
-[Glossary](wiki/Glossary)
+[Glossary](Glossary)
 
 [UML](wiki/UML)
