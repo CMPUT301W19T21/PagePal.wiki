@@ -6,6 +6,9 @@ Basic Actions:
 
 Borrower Actions Only:
 ![BorrowerActions](https://i.imgur.com/sT4VToh.png)
+[full size image]
+(https://camo.githubusercontent.com/f55412beaf279dbac35b10534f776b03e69c29e4/68747470733a2f2f692e696d6775722e636f6d2f73543456546f682e706e67)
+
 Owner Actions Only:
 ![OwnerActions](https://i.imgur.com/yR8OhNk.png)
 
