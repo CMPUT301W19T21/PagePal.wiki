@@ -5,8 +5,9 @@ Req Spec:
 
 UI & Story:
 
-- Re-uploaded UI as smaller images
-- Re-worked a number of UI interfaces to use more icons and be more usable
+- Re-worked a number of UI interfaces to use more icons and be more simplified
+- Re-uploaded UI as smaller diagrams with higher quality images and more labels
+- Added requirement numbers to the storyboard 
 
 Glossary:
 
