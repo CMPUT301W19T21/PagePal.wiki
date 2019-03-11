@@ -21,7 +21,7 @@ Overview:
 
 - [x] Firebase Connectivity March 1st
 
-- [ ] ViewBook March 1st
+- [x] ViewBook March 1st
   - [x] US 01.03.01
   - [x] US 01.04.01
   - [x] US 01.05.01
