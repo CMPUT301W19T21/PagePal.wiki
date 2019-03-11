@@ -12,7 +12,7 @@ Overview:
 ## Project Part 4 03/11/2019
 
 - [ ] User_Account February 22nd
-  - [ ] US 02.01.01
+  - [x] US 02.01.01
   - [ ] US 02.02.01
   - [ ] US 02.03.01
 
