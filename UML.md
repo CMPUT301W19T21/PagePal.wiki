@@ -1,3 +1,3 @@
-[View full size image](https://i.imgur.com/Ti2JlVH.png)
+[View full size image](https://i.imgur.com/q0Xcr1R.png)
 
-![UML](https://i.imgur.com/Ti2JlVH.png)
+![UML](https://i.imgur.com/q0Xcr1R.png)
