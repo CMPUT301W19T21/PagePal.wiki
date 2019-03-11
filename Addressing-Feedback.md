@@ -16,6 +16,6 @@ Glossary:
 # Part 3 Feedback Adjustments:
 
 OOAD:
--Re-worked the lack of separation of concerns. We separated all the lists we had in the user class
+- Re-worked the lack of separation of concerns. We separated all the lists we had in the user class
  
 
