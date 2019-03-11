@@ -1,1 +1,3 @@
-[UML ](https://github.com/CMPUT301W19T21/PagePal/wiki/UML)
+[View full size image](https://i.imgur.com/q0Xcr1R.png)
+
+![UML](https://i.imgur.com/q0Xcr1R.png)
