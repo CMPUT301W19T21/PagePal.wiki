@@ -16,20 +16,20 @@ Overview:
   - [x] US 02.02.01
   - [x] US 02.03.01
 
-- [ ] AddBook February 22nd
-  - [ ] US 01.01.01
+- [x] AddBook February 22nd
+  - [x] US 01.01.01
 
-- [ ] Firebase Connectivity March 1st
+- [x] Firebase Connectivity March 1st
 
 - [ ] ViewBook March 1st
-  - [ ] US 01.03.01
-  - [ ] US 01.04.01
-  - [ ] US 01.05.01
-  - [ ] US 06.03.01
+  - [x] US 01.03.01
+  - [x] US 01.04.01
+  - [x] US 01.05.01
+  - [x] US 06.03.01
 
-- [ ] Edit/Delete Book March 8th
-  - [ ] US 01.06.01
-  - [ ] US 01.07.01
+- [x] Edit/Delete Book March 8th
+  - [x] US 01.06.01
+  - [x] US 01.07.01
 
 - [ ] Searching March 8th
   - [ ] US 03.01.01
@@ -55,7 +55,7 @@ Overview:
   - [ ] US 09.02.01
 
 - [ ] Photographs March 15th
-  - [ ] US 08.01.01
+  - [x] US 08.01.01
   - [ ] US 08.02.01
   - [ ] US 08.03.01
 
