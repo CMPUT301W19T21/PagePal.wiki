@@ -31,9 +31,9 @@ Overview:
   - [x] US 01.06.01
   - [x] US 01.07.01
 
-- [ ] Searching March 8th
-  - [ ] US 03.01.01
-  - [ ] US 03.02.01
+- [x] Searching March 8th
+  - [x] US 03.01.01
+  - [x] US 03.02.01
 
 - [ ] Requesting March 8th
   - [ ] US 04.01.01
