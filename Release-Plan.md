@@ -35,24 +35,24 @@ Overview:
   - [x] US 03.01.01
   - [x] US 03.02.01
 
-- [ ] Requesting March 8th
+- [x] Requesting March 8th
   - [x] US 04.01.01
   - [x] US 04.02.01
-  - [ ] US 04.03.01
+  - [x] US 04.03.01
   - [X] US 04.04.01
 
-- [ ] Accepting March 8th
-  - [ ] US 05.01.01
+- [x] Accepting March 8th
+  - [x] US 05.01.01
   - [X] US 05.02.01
-  - [ ] US 05.03.01
-  - [ ] US 05.04.01
+  - [x] US 05.03.01
+  - [x] US 05.04.01
 
 
 ## Project Part 5 04/01/2019
 
-- [ ] Location March 15th
-  - [ ] US 09.01.01
-  - [ ] US 09.02.01
+- [x] Location March 15th
+  - [x] US 09.01.01
+  - [x] US 09.02.01
 
 - [x] Photographs March 15th
   - [x] US 08.01.01
@@ -64,8 +64,8 @@ Overview:
 
 - [ ] Scanning March 22nd
   - [ ] US 01.02.01
-  - [ ] US 06.01.01
-  - [ ] US 06.02.01
-  - [ ] US 07.01.01
-  - [ ] US 07.02.01
+  - [x] US 06.01.01
+  - [x] US 06.02.01
+  - [x] US 07.01.01
+  - [x] US 07.02.01
 
