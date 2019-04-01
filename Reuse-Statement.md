@@ -18,8 +18,7 @@ All integrated software we used have the page and the License used for the proje
 * [Android Support Library ](https://developer.android.com/topic/libraries/support-library/)
 * [Espresso](https://developer.android.com/training/testing/espresso/)
 * [Camera](https://developer.android.com/training/camera)
-* [Camera](https://developer.android.com/training/camera)*
-
+* [BitMap](https://developer.android.com/reference/android/graphics/Bitmap)
 * [User Interface ](https://developer.android.com/guide/topics/ui)
 * [Search](https://developer.android.com/guide/topics/search)
 * [User Location](https://developer.android.com/training/location)
