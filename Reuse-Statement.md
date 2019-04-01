@@ -16,6 +16,7 @@ All integrated software we used have the page and the License used for the proje
 ### Android Library
 * Library Support for Android (recyclerview, maps) 
 * [Android Support Library ](https://developer.android.com/topic/libraries/support-library/)
+* [RecyclerView](https://developer.android.com/guide/topics/ui/layout/recyclerview)
 * [Espresso](https://developer.android.com/training/testing/espresso/)
 * [Camera](https://developer.android.com/training/camera)
 * [BitMap](https://developer.android.com/reference/android/graphics/Bitmap)
