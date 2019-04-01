@@ -38,5 +38,5 @@ All integrated software we used have the page and the License used for the proje
 * [Google Maps](https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
 
 
-###Reuse Statement in our Code
+###### Reuse Statement in our Code  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
