@@ -7,3 +7,27 @@ Android Studio & SDK
 * [Android Studio ](https://developer.android.com/studio/)
 * [License Agreement ](https://developer.android.com/studio/)
 
+Android Software
+* Operating System 
+* [Android](https://www.android.com/)
+* [License Agreement ](https://www.gnu.org/licenses/gpl-3.0.html)
+
+Android Library
+* Library Support for Android (recyclerview, maps) 
+* [Android Support Library ](https://developer.android.com/topic/libraries/support-library/)
+* [Espresso](https://developer.android.com/training/testing/espresso/)
+* [Camera](https://developer.android.com/training/camera)
+* [User Interface ](https://developer.android.com/guide/topics/ui)
+* [Search](https://developer.android.com/guide/topics/search)
+* [User Location](https://developer.android.com/training/location)
+* [Drawables ](https://developer.android.com/guide/topics/graphics/drawables)
+* [License Agreement ](https://www.gnu.org/licenses/gpl-3.0.html)
+
+Grade-android-javadoc-plugin 
+* [Website for Gradle Android JavaDoc Plugin ](https://github.com/vanniktech/gradle-android-javadoc-plugin)
+
+Google Maps 
+* [Google Maps](https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
+
+
+
