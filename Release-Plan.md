@@ -54,13 +54,13 @@ Overview:
   - [ ] US 09.01.01
   - [ ] US 09.02.01
 
-- [ ] Photographs March 15th
+- [x] Photographs March 15th
   - [x] US 08.01.01
-  - [ ] US 08.02.01
-  - [ ] US 08.03.01
+  - [x] US 08.02.01
+  - [x] US 08.03.01
 
-- [ ] Wow March 22nd
-  - [ ] US 10.01.01
+- [x] Wow March 22nd
+  - [x] US 10.01.01
 
 - [ ] Scanning March 22nd
   - [ ] US 01.02.01
