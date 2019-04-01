@@ -38,4 +38,7 @@ All integrated software we used have the page and the License used for the proje
 
 
 ### Reuse Statement in our Code  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* [ReccomendationRecyclerViewAdapter](https://www.youtube.com/watch?v=94rCjYxvzEE)
+* I used this to help me figure out how to create a horizontal recycler for the reccomendation feature and helped me when creating the book history as well. 
 
+ 
