@@ -3,8 +3,8 @@ This is the list of integrated software used to in the PagePal app
 All integrated software we used have the page and the License used for the project
 
 ### UML Design
-[Draw.io](https://www.draw.io/)
-[License Agreement ](https://www.apache.org/licenses/LICENSE-2.0)
+* [Draw.io](https://www.draw.io/)
+* [License Agreement ](https://www.apache.org/licenses/LICENSE-2.0)
 
 ### Android Studio & SDK 
 * Was the Visual layout editor and build system we used for the project 
@@ -29,6 +29,10 @@ All integrated software we used have the page and the License used for the proje
 
 ### Grade-android-javadoc-plugin 
 * [Website for Gradle Android JavaDoc Plugin ](https://github.com/vanniktech/gradle-android-javadoc-plugin)
+
+### FireBase
+* Was used to hold all of our data for each user 
+* [FireBase](https://firebase.google.com/)
 
 ### Google Maps 
 * [Google Maps](https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
