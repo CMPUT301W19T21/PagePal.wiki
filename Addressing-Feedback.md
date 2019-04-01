@@ -17,5 +17,45 @@ Glossary:
 
 OOAD:
 - Re-worked the lack of separation of concerns. We separated all the lists we had in the user class
+
+# Part 4 Feedback Adjustments:
+
+Fix UML -> Austin 
+JavaDoc -> Noah
+Espresso -> Tanner 
+
+JavaDoc:
+
+-Added the JavaDoc to Master 
+
+Release planning:
+
+-Re-worked the release planning and aimed for finishing the project by March 28, 2019
+
+Test Cases: 
+
+-Went through previous test cases and introduced better test cases for the next project deadline
+
+Reuse Statement:
+
+-Added Reuse Statements to our code. 
+
+Tool Practices: 
+
+-After the lab part 4 meeting with the TA, we all went to a study room and planned out which part shall be done by which members:
+
+Accepting/Requesting + Notifications -> Noah
+Images/Scanner                       -> Aaron
+Recommendations + History List       -> Austin 
+Notifications                        -> Noah
+UI Design + Video Project            -> Brynn
+Bug Fixes + General help             -> Tanner
+
+UML Diagrams:
+
+-Fixed the wiki page to have previous UML Designs from past deadlines
+
+
+
  
 
