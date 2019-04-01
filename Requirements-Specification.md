@@ -159,6 +159,6 @@
 
 ## Wow!
 [10.01.01:](https://github.com/CMPUT301W19T21/PagePal/wiki/recommendations)
-- As a borrower, I want to see recommended books based on my reading history including genre and authors based on proximity. 
+- As a borrower, I want to see recommended books based on my reading history including genre and I want to see my book history in case I want to delete a previous book
 - So that I can find books similar to those I've read available around me.
 - value: 4
