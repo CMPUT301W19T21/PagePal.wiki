@@ -62,8 +62,8 @@ Overview:
 - [x] Wow March 22nd
   - [x] US 10.01.01
 
-- [ ] Scanning March 22nd
-  - [ ] US 01.02.01
+- [x] Scanning March 22nd
+  - [x] US 01.02.01
   - [x] US 06.01.01
   - [x] US 06.02.01
   - [x] US 07.01.01
