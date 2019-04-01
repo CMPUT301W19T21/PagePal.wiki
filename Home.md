@@ -8,6 +8,6 @@
 
 [UML](wiki/UML)
 
-[Addressing Feedback](https://github.com/CMPUT301W19T21/PagePal/wiki/Addressing-Feedback)
+(https://github.com/CMPUT301W19T21/PagePal/wiki/Addressing-Feedback)
 
 [Reuse Statement](wiki/Reuse-Statement)
