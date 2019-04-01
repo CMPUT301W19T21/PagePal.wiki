@@ -38,7 +38,7 @@ Test Cases:
 
 Reuse Statement:
 
-* Added Reuse Statements to our code. 
+* Added Reuse Statements to the sidebar. 
 
 Tool Practices: 
 
