@@ -2,6 +2,10 @@ This is the list of integrated software used to in the PagePal app
 
 All integrated software we used have the page and the License used for the project
 
+### UML Design
+[Draw.io](https://www.draw.io/)
+[License Agreement ](https://www.apache.org/licenses/LICENSE-2.0)
+
 ### Android Studio & SDK 
 * Was the Visual layout editor and build system we used for the project 
 * [Android Studio ](https://developer.android.com/studio/)
