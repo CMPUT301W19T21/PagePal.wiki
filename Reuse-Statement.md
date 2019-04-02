@@ -34,7 +34,7 @@ All integrated software we used have the page and the License used for the proje
 * [FireBase](https://firebase.google.com/)
 
 ### Zebra Crossing
-* [ZXing] (https://github.com/zxing/zxing)
+* [ZXing](https://github.com/zxing/zxing)
 
 ### Google Maps 
 * [Google Maps](https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
